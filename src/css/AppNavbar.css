@@ -1,0 +1,4 @@
+[data-bs-theme="dark"] .AppNavbar {
+  background-color: var(--bs-tertiary-bg);
+  color: var(--bs-body-color);
+}

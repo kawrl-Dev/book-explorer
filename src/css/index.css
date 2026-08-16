@@ -1,0 +1,26 @@
+.book-card {
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.book-card__cover {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  background: #e9ecef;
+  transition: transform 0.15s ease;
+}
+
+.book-card__cover--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-size: 0.85rem;
+  text-align: center;
+}
